@@ -16,6 +16,8 @@ meses = int(input("Ingrese el número de meses: "))
 
 dinero_ahorrado = ahorro_mensual * meses
 total_acumulado = dinicial + dinero_ahorrado
+if total_acumulado > 10000000:
+    print("¡Felicidades! Has superado tu meta de $10.000.000.")
 meta = 10000000
 faltante = meta - total_acumulado
 print("Dinero ahorrado durante todos los meses: $", dinero_ahorrado)
